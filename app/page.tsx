@@ -15,14 +15,7 @@ export default function Home() {
           <p className="font-display mb-12 max-w-[42rem] text-3xl leading-snug text-foreground md:text-4xl">
   I'm passionate about building things that focus on user experience, and about automating the everyday, in tech and in daily life.
 </p>
-<ul className="max-w-[42rem] space-y-10">
-            {about.map((item) => (
-              <li key={item.title}>
-                <h3 className="font-display text-2xl text-foreground">{item.title}</h3>
-                <p className="mt-2 text-lg leading-relaxed text-muted">{item.text}</p>
-              </li>
-            ))}
-          </ul>
+
 
           <a
             href={`mailto:${EMAIL}`}
