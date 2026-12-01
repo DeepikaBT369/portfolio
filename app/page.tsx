@@ -25,7 +25,9 @@ export default function Home() {
 
         <div className="md:pt-[28px]">
           <h2 className="font-display mb-12 text-5xl text-blossom md:text-6xl">About Me</h2>
-          <ul className="max-w-[42rem] space-y-10">
+          <p className="font-display mb-12 max-w-[42rem] text-3xl leading-snug text-foreground md:text-4xl">
+  I'm passionate about building things that focus on user experience, and about automating the everyday, in tech and in daily life.
+</p><ul className="max-w-[42rem] space-y-10">
             {about.map((item) => (
               <li key={item.title}>
                 <h3 className="font-display text-2xl text-foreground">{item.title}</h3>
@@ -36,7 +38,7 @@ export default function Home() {
 
           <a
             href={`mailto:${EMAIL}`}
-            className="mt-12 inline-flex items-center gap-3 rounded-full border border-blossom px-5 py-3 text-blossom transition-colors hover:bg-blossom hover:text-background focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blossom"
+            className="mt-12 inline-flex cursor-pointer items-center gap-3 rounded-full border border-blossom px-5 py-3 text-blossom transition duration-200 ease-out hover:-translate-y-0.5 hover:bg-blossom hover:text-background hover:shadow-[0_10px_28px_-8px_rgba(241,167,174,0.55)] active:translate-y-0 motion-reduce:transition-none motion-reduce:hover:translate-y-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blossom"
           >
             <svg
               aria-hidden="true"
