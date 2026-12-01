@@ -1,18 +1,7 @@
 import BloomField from "./components/BloomField";
 
 const about = [
-  {
-    title: "Consulting & Business Expertise",
-    text: "Nearly six years at McKinsey & Company, collaborating with global consulting teams and delivering thousands of executive-ready presentations, transforming complex data into compelling business insights.",
-  },
-  {
-    title: "Strategy & Analytical Thinking",
-    text: "Skilled in structured problem-solving, data visualization, rapid decision-making, and delivering high-quality solutions under tight deadlines across international time zones.",
-  },
-  {
-    title: "Business Meets Technology",
-    text: "Pursuing an MS in Information Technology at Clark University (2026), specializing in Product Development, Business Analysis, Marketing, and Data-Driven Marketing Management, with technical skills in Python, SQL, and data analytics.",
-  },
+ 
 ];
 
 const EMAIL = "deepikagowdabt@gmail.com";
@@ -27,7 +16,8 @@ export default function Home() {
           <h2 className="font-display mb-12 text-5xl text-blossom md:text-6xl">About Me</h2>
           <p className="font-display mb-12 max-w-[42rem] text-3xl leading-snug text-foreground md:text-4xl">
   I'm passionate about building things that focus on user experience, and about automating the everyday, in tech and in daily life.
-</p><ul className="max-w-[42rem] space-y-10">
+</p>
+<ul className="max-w-[42rem] space-y-10">
             {about.map((item) => (
               <li key={item.title}>
                 <h3 className="font-display text-2xl text-foreground">{item.title}</h3>
