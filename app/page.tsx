@@ -1,8 +1,6 @@
 import BloomField from "./components/BloomField";
 
-const about = [
- 
-];
+
 
 const EMAIL = "deepikagowdabt@gmail.com";
 
